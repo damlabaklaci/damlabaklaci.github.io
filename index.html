@@ -6,26 +6,27 @@
 <title>Damla Baklacı</title>
 <meta name="claude:search" content="A dark, minimal single-column portfolio website with subtle scroll and hover animations for a management and technology student, with an intro, about bullets, experience cards with tag rows, a project card for a dream-analysis app with phone screenshots, skills, education and a contact section. Near-black background, thin grey borders and clean sans-serif type. Also known as a personal site, online CV or resume website.">
 <meta name="description" content="Damla Baklacı – MSc Management and Technology student at TUM. Product management and marketing experience at Mercedes-Benz and Siemens.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#0d0b16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0a0a;--card:#111111;--line:#232323;--ink:#ededed;--soft:#a1a1a1;--dim:#6f6f6f;--acc:#a78bfa}
+:root{color-scheme:dark;--bg:#0d0b16;--card:rgba(255,255,255,.035);--line:rgba(196,181,253,.13);--ink:#f1eefb;--soft:#b3adc8;--dim:#7f7898;--acc:#a78bfa}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(900px 600px at 12% -10%,rgba(124,92,240,.22),transparent 60%),radial-gradient(800px 600px at 100% 40%,rgba(236,72,153,.10),transparent 60%),radial-gradient(900px 700px at 0% 100%,rgba(56,189,248,.08),transparent 60%)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
 .mono{font-family:"Geist Mono",ui-monospace,monospace}
-h2{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 22px}
+h2{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 22px;background:linear-gradient(90deg,#fff,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
 section{padding:56px 0;border-top:1px solid var(--line)}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;transition:border-color .2s,background .2s}
-.btn:hover{border-color:#3a3a3a;background:#161616}
+.btn:hover{border-color:rgba(196,181,253,.35);background:rgba(255,255,255,.07)}
 .btn.w{background:var(--ink);color:#0a0a0a;border-color:var(--ink)}
 .btn.w:hover{background:#fff}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:12.5px;color:var(--soft);border:1px solid var(--line);background:#0f0f0f;border-radius:6px;padding:2px 8px}
+.tags span{font-size:12.5px;color:var(--soft);border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:6px;padding:2px 8px}
 a:focus-visible,button:focus-visible,.shots:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -34,9 +35,10 @@ a:focus-visible,button:focus-visible,.shots:focus-visible{outline:2px solid var(
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:9;background:rgba(10,10,10,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:9;background:rgba(13,11,22,.72);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;height:62px}
-.logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:13px;text-decoration:none;margin-right:auto;background:var(--card)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font-weight:600;font-size:15px}
+.logo img{width:36px;height:36px;border-radius:50%;object-fit:cover;padding:2px;background:linear-gradient(135deg,#a78bfa,#f0abfc)}
 header nav{display:flex;gap:20px;font-size:14px;color:var(--soft)}
 header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
 @media(max-width:560px){header nav a.hide{display:none}}
@@ -44,7 +46,7 @@ header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Back to top">DB</a>
+    <a class="logo" href="#top" aria-label="Back to top"><img src="assets/avatar.webp" alt=""><span>Damla Baklacı</span></a>
     <nav id="nav"><a class="hide" href="#about">About</a><a class="hide" href="#experience">Experience</a><a class="hide" href="#projects">Projects</a><a href="Damla_Baklaci_CV.pdf" download>Resume</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
@@ -109,9 +111,13 @@ header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
 
 <style>
 .pj{border:1px solid var(--line);background:var(--card);border-radius:16px;overflow:hidden}
-.pj .shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px;background:linear-gradient(160deg,#1a1530,#0f0f14);border-bottom:1px solid var(--line);scrollbar-width:none}
+.pj .shots{overflow:hidden;padding:34px 0 30px;background:radial-gradient(120% 140% at 20% 0%,#3b2a7a 0%,#1d1640 45%,#120f24 100%);border-bottom:1px solid var(--line);-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.pj .shots .tr{display:flex;width:max-content;animation:mq 45s linear infinite}
+.pj .shots:hover .tr{animation-play-state:paused}
 .pj .shots::-webkit-scrollbar{display:none}
-.pj .shots img{flex:0 0 auto;width:min(170px,42vw);height:auto;border-radius:20px;scroll-snap-align:start;display:block}
+.pj .shots img{flex:0 0 auto;width:min(170px,40vw);height:auto;border-radius:20px;display:block;margin-right:18px;box-shadow:0 18px 40px rgba(0,0,0,.45);animation:bob 5s ease-in-out infinite alternate}
+.pj .shots img:nth-child(even){animation-delay:-2.5s}
+@keyframes bob{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
 .pj .body{padding:22px}
 .pj .top{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
 .pj h3{font-size:19px;font-weight:600;margin:0}
@@ -119,7 +125,7 @@ header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
 .pj .sub{color:var(--dim);font-size:13.5px;margin-bottom:14px}
 .pj p{color:var(--soft);font-size:15px;margin:0 0 14px}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
-.nums div{border:1px solid var(--line);border-radius:10px;padding:12px;background:#0d0d0d}
+.nums div{border:1px solid var(--line);border-radius:10px;padding:12px;background:rgba(124,92,240,.06)}
 .nums b{display:block;font-size:20px;font-weight:600}
 .nums span{display:block;font-size:12.5px;color:var(--dim);line-height:1.35;margin-top:4px}
 .pj .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -130,12 +136,12 @@ header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
   <div class="wrap">
     <h2>Projects</h2>
     <article class="pj">
-      <div class="shots" tabindex="0" aria-label="Project screenshots">
+      <div class="shots" aria-label="Project screenshots"><div class="tr" id="shotTr">
         <img src="assets/interpretation.webp" alt="Dream interpretation screen" loading="lazy">
         <img src="assets/visuals.webp" alt="Generated dream visuals" loading="lazy">
         <img src="assets/therapist.webp" alt="Linking an account with a therapist" loading="lazy">
         <img src="assets/diary.webp" alt="Dream diary calendar" loading="lazy">
-        <img src="assets/archetypes.webp" alt="Archetype guide" loading="lazy">
+        <img src="assets/archetypes.webp" alt="Archetype guide" loading="lazy"></div>
       </div>
       <div class="body">
         <div class="top"><h3>Dreamish</h3><span class="badge">Bachelor's thesis</span></div>
@@ -208,7 +214,7 @@ header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
 #contact p{color:var(--soft);margin:0 0 26px;max-width:34em}
 .mailbox{display:flex;flex-wrap:wrap;align-items:center;gap:10px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 14px 14px 20px;margin-bottom:16px}
 .mailbox a{flex:1;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
-.mailbox button{min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:#181818;color:var(--ink);font:500 14px Geist,sans-serif;cursor:pointer}
+.mailbox button{min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink);font:500 14px Geist,sans-serif;cursor:pointer}
 .mailbox button:hover{border-color:#3a3a3a}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--dim)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -266,12 +272,11 @@ header nav a.on{color:var(--ink)}
 .spot:hover{border-color:#34304a!important}
 .xp article,.langs div,.nums div{transition:transform .25s,border-color .25s}
 .xp article:hover{transform:translateY(-2px)}
-.pj .shots img{transition:transform .35s}
-.pj .shots img:hover{transform:translateY(-6px) scale(1.02)}
+
 .btn.w{position:relative;overflow:hidden}
 .btn.w::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);animation:shine 5s ease-in-out 2s infinite}
 @keyframes shine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero h1 .ch{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pj .shots{overflow-x:auto}.pj .shots .tr{animation:none}.js .rv{opacity:1;transform:none}.hero h1 .ch{opacity:1;transform:none}}
 </style>
 <script>
 {
@@ -314,6 +319,7 @@ document.getElementById('ed').innerHTML=ed.map(([d,s,w])=>`<div><div><h3>${d}</h
 const cp=document.getElementById('copy');
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('damlabaklaciii@gmail.com');cp.textContent='Copied'}catch(e){cp.textContent='Select the address to copy'}setTimeout(()=>cp.textContent='Copy',2000)});
 /* motion */
+const st=document.getElementById('shotTr');st.insertAdjacentHTML('beforeend',st.innerHTML.replace(/<img /g,'<img aria-hidden="true" '));
 
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const h1=document.querySelector('.hero h1');
