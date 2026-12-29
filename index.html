@@ -14,7 +14,15 @@
 :root{color-scheme:dark;--bg:#0d0b16;--card:rgba(255,255,255,.035);--line:rgba(196,181,253,.13);--ink:#f1eefb;--soft:#b3adc8;--dim:#7f7898;--acc:#a78bfa}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(900px 600px at 12% -10%,rgba(124,92,240,.22),transparent 60%),radial-gradient(800px 600px at 100% 40%,rgba(236,72,153,.10),transparent 60%),radial-gradient(900px 700px at 0% 100%,rgba(56,189,248,.08),transparent 60%)}
+.aurora{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.aurora i:nth-child(1){width:46vw;height:46vw;left:-12vw;top:-14vw;background:#5b3fd6;animation:dr1 28s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:40vw;height:40vw;right:-14vw;top:18vh;background:#b03d8f;opacity:.35;animation:dr2 34s ease-in-out infinite alternate}
+.aurora i:nth-child(3){width:44vw;height:44vw;left:-10vw;bottom:-20vw;background:#1e5fa8;opacity:.35;animation:dr3 40s ease-in-out infinite alternate}
+@keyframes dr1{to{transform:translate(18vw,22vh) scale(1.15)}}
+@keyframes dr2{to{transform:translate(-14vw,30vh) scale(.9)}}
+@keyframes dr3{to{transform:translate(20vw,-26vh) scale(1.1)}}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
@@ -43,6 +51,8 @@ header nav{display:flex;gap:20px;font-size:14px;color:var(--soft)}
 header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
 @media(max-width:560px){header nav a.hide{display:none}}
 </style>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="stars" aria-hidden="true"></canvas>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header>
   <div class="wrap">
@@ -67,7 +77,6 @@ header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
   <p class="loc">MSc Management and Technology at TUM · Munich, Germany</p>
   <div class="cta">
     <a class="btn w" href="#contact">Contact me</a>
-    <a class="btn" href="Damla_Baklaci_CV.pdf" download>View resume</a>
     <a class="btn" href="https://www.linkedin.com/in/damlabaklaci" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </div>
@@ -276,7 +285,7 @@ header nav a.on{color:var(--ink)}
 .btn.w{position:relative;overflow:hidden}
 .btn.w::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);animation:shine 5s ease-in-out 2s infinite}
 @keyframes shine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-@media (prefers-reduced-motion:reduce){.pj .shots{overflow-x:auto}.pj .shots .tr{animation:none}.js .rv{opacity:1;transform:none}.hero h1 .ch{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.aurora i{animation:none}.pj .shots{overflow-x:auto}.pj .shots .tr{animation:none}.js .rv{opacity:1;transform:none}.hero h1 .ch{opacity:1;transform:none}}
 </style>
 <script>
 {
@@ -319,9 +328,14 @@ document.getElementById('ed').innerHTML=ed.map(([d,s,w])=>`<div><div><h3>${d}</h
 const cp=document.getElementById('copy');
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('damlabaklaciii@gmail.com');cp.textContent='Copied'}catch(e){cp.textContent='Select the address to copy'}setTimeout(()=>cp.textContent='Copy',2000)});
 /* motion */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+{const c=document.getElementById('stars'),x=c.getContext('2d');let W,H,D=Math.min(devicePixelRatio||1,2),pts=[];
+const size=()=>{W=c.width=innerWidth*D;H=c.height=innerHeight*D;pts=Array.from({length:Math.round(innerWidth*innerHeight/9000)},()=>({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.2+.3)*D,p:Math.random()*6.28,s:.4+Math.random()*1.2,v:(Math.random()*.06+.02)*D}))};
+size();addEventListener('resize',size);
+const draw=t=>{x.clearRect(0,0,W,H);for(const q of pts){const a=.25+.55*(.5+.5*Math.sin(t/1000*q.s+q.p));x.globalAlpha=a;x.fillStyle=q.r>1.2*D?'#e9d5ff':'#ffffff';x.beginPath();x.arc(q.x,q.y,q.r,0,6.28);x.fill();if(!RM){q.y-=q.v;if(q.y<-5){q.y=H+5;q.x=Math.random()*W}}}if(!RM)requestAnimationFrame(draw)};
+requestAnimationFrame(draw)}
 const st=document.getElementById('shotTr');st.insertAdjacentHTML('beforeend',st.innerHTML.replace(/<img /g,'<img aria-hidden="true" '));
 
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const h1=document.querySelector('.hero h1');
 h1.innerHTML=[...h1.textContent].map((c,i)=>c===' '?' ':`<span class="ch" style="animation-delay:${i*35}ms">${c}</span>`).join('');
 const words=['product management','marketing strategy','data analysis','product design'];
