@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damla Baklacı</title>
+<meta name="claude:search" content="A dark, minimal single-column portfolio website with subtle scroll and hover animations for a management and technology student, with an intro, about bullets, experience cards with tag rows, a project card for a dream-analysis app with phone screenshots, skills, education and a contact section. Near-black background, thin grey borders and clean sans-serif type. Also known as a personal site, online CV or resume website.">
+<meta name="description" content="Damla Baklacı – MSc Management and Technology student at TUM. Product management and marketing experience at Mercedes-Benz and Siemens.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--card:#111111;--line:#232323;--ink:#ededed;--soft:#a1a1a1;--dim:#6f6f6f;--acc:#a78bfa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.mono{font-family:"Geist Mono",ui-monospace,monospace}
+h2{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 22px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;transition:border-color .2s,background .2s}
+.btn:hover{border-color:#3a3a3a;background:#161616}
+.btn.w{background:var(--ink);color:#0a0a0a;border-color:var(--ink)}
+.btn.w:hover{background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12.5px;color:var(--soft);border:1px solid var(--line);background:#0f0f0f;border-radius:6px;padding:2px 8px}
+a:focus-visible,button:focus-visible,.shots:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:rgba(10,10,10,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:13px;text-decoration:none;margin-right:auto;background:var(--card)}
+header nav{display:flex;gap:20px;font-size:14px;color:var(--soft)}
+header nav a{text-decoration:none}header nav a:hover{color:var(--ink)}
+@media(max-width:560px){header nav a.hide{display:none}}
+</style>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Back to top">DB</a>
+    <nav id="nav"><a class="hide" href="#about">About</a><a class="hide" href="#experience">Experience</a><a class="hide" href="#projects">Projects</a><a href="Damla_Baklaci_CV.pdf" download>Resume</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:88px 22px 64px}
+.hero .hi{color:var(--dim);font-size:14px;margin-bottom:22px}
+.hero .hi i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:8px;box-shadow:0 0 0 4px rgba(74,222,128,.12)}
+.hero h1{font-size:clamp(40px,7vw,58px);font-weight:600;letter-spacing:-.035em;line-height:1.05;margin:0 0 14px}
+.hero .role{font-size:19px;color:var(--soft);margin:0 0 8px}
+.hero .loc{font-size:14px;color:var(--dim);margin:0 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<div class="herobg"><div class="glow" aria-hidden="true"></div><div class="grid" aria-hidden="true"></div>
+<div class="hero wrap" id="top">
+  <h1>Damla Baklacı</h1>
+  <p class="role">I work on <span class="rot"><span id="rot">product management</span></span></p>
+  <p class="loc">MSc Management and Technology at TUM · Munich, Germany</p>
+  <div class="cta">
+    <a class="btn w" href="#contact">Contact me</a>
+    <a class="btn" href="Damla_Baklaci_CV.pdf" download>View resume</a>
+    <a class="btn" href="https://www.linkedin.com/in/damlabaklaci" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div>
+</div>
+
+<style>
+.about ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.about li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;color:var(--soft)}
+.about li::before{content:"→";color:var(--dim)}
+.about li b{color:var(--ink);font-weight:500}
+.about .music{margin:28px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--ink);font-size:17px}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <ul>
+      <li><span>I'm doing my master's in <b>Management and Technology at TUM</b>, focusing on marketing and computer engineering. Before that, I studied Management Engineering at ITU and spent an exchange semester at TU Delft.</span></li>
+      <li><span>I've worked in product and marketing teams at <b>Mercedes-Benz and Siemens</b>, on sales forecasting, competitor analysis, dashboards and reporting for management.</span></li>
+      <li><span>For my bachelor's thesis, I designed and built <b>Dreamish</b>, an AI-based dream analysis app, working with <b>LLMs, NLP and machine learning in Python and R</b>.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.xp{display:grid;gap:14px}
+.xp article{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:20px 22px}
+.xp .top{display:flex;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;align-items:baseline}
+.xp h3{font-size:17px;font-weight:600;margin:0}
+.xp .co{color:var(--soft);font-size:15px;margin:2px 0 12px}
+.xp .when{font-size:13px;color:var(--dim)}
+.xp ul{margin:0 0 14px;padding-left:18px;color:var(--soft);font-size:15px}
+.xp li{margin-bottom:5px}
+.xp li::marker{color:var(--dim)}
+</style>
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="xp" id="xp"></div>
+  </div>
+</section>
+
+<style>
+.pj{border:1px solid var(--line);background:var(--card);border-radius:16px;overflow:hidden}
+.pj .shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px;background:linear-gradient(160deg,#1a1530,#0f0f14);border-bottom:1px solid var(--line);scrollbar-width:none}
+.pj .shots::-webkit-scrollbar{display:none}
+.pj .shots img{flex:0 0 auto;width:min(170px,42vw);height:auto;border-radius:20px;scroll-snap-align:start;display:block}
+.pj .body{padding:22px}
+.pj .top{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.pj h3{font-size:19px;font-weight:600;margin:0}
+.badge{font-size:12px;border:1px solid #3b2f63;color:#c4b5fd;background:#17122a;border-radius:999px;padding:2px 10px}
+.pj .sub{color:var(--dim);font-size:13.5px;margin-bottom:14px}
+.pj p{color:var(--soft);font-size:15px;margin:0 0 14px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.nums div{border:1px solid var(--line);border-radius:10px;padding:12px;background:#0d0d0d}
+.nums b{display:block;font-size:20px;font-weight:600}
+.nums span{display:block;font-size:12.5px;color:var(--dim);line-height:1.35;margin-top:4px}
+.pj .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pj .credit{font-size:13px;color:var(--dim);margin-top:16px}
+@media(max-width:560px){.nums{grid-template-columns:1fr}}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <article class="pj">
+      <div class="shots" tabindex="0" aria-label="Project screenshots">
+        <img src="assets/interpretation.webp" alt="Dream interpretation screen" loading="lazy">
+        <img src="assets/visuals.webp" alt="Generated dream visuals" loading="lazy">
+        <img src="assets/therapist.webp" alt="Linking an account with a therapist" loading="lazy">
+        <img src="assets/diary.webp" alt="Dream diary calendar" loading="lazy">
+        <img src="assets/archetypes.webp" alt="Archetype guide" loading="lazy">
+      </div>
+      <div class="body">
+        <div class="top"><h3>Dreamish</h3><span class="badge">Bachelor's thesis</span></div>
+        <div class="sub mono">2025 – 2026 · Istanbul Technical University</div>
+        <p>Dreamish is a web app that interprets dreams. Users describe a dream and get an analysis of its symbols and emotional tone, the related Jungian archetype, and an AI-generated image.</p>
+        <p>I designed the product and built the analysis behind it, using NLP and machine learning in Python and R on 21,885 dream reports, with an LLM generating the interpretations.</p>
+        <p>Users can also connect with their therapist through an 8-digit code. Once they approve, the therapist can follow their dream logs, emotional trends and archetypes on a dashboard.</p>
+        <div class="nums">
+          <div><b>21,885</b><span>dream reports analysed</span></div>
+          <div><b>4.82/5</b><span>interpretation rating</span></div>
+          <div><b>4.73/5</b><span>visual rating</span></div>
+        </div>
+        <div class="tags"><span>LLMs</span><span>NLP</span><span>Machine learning</span><span>Python</span><span>R</span><span>Product design</span><span>Therapist integration</span></div>
+        <div class="links"><a class="btn w" href="https://dreamish.netlify.app/" target="_blank" rel="noopener">Live app ↗</a></div>
+        <div class="credit">Built with Dilan Kaplan · Supervised by Doç. Dr. Nihan Yıldırım</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.mqs{display:grid;gap:12px;margin:0 -22px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq{overflow:hidden}
+.mq .tr{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq:nth-child(2) .tr{animation-direction:reverse;animation-duration:44s}
+.mq:nth-child(3) .tr{animation-duration:34s}
+.mq:hover .tr{animation-play-state:paused}
+.mq span{margin-right:10px;white-space:nowrap;font-size:14.5px;color:var(--ink);border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px}
+.mq span b{font-weight:500;color:var(--acc);margin-right:6px}
+.lh{font-size:14px;font-weight:500;color:var(--dim);margin:40px 0 12px}
+.langs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.langs div{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:16px 18px}
+.langs b{display:block;font-weight:600;font-size:16px}
+.langs span{display:block;color:var(--soft);font-size:14.5px;margin-top:2px}
+.langs em{display:block;font-style:normal;color:var(--dim);font-size:13px;margin-top:6px}
+@media(max-width:560px){.langs{grid-template-columns:1fr}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mqs{margin:0;-webkit-mask:none;mask:none}.mq .tr{flex-wrap:wrap;width:auto}.mq .dup{display:none}}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="mqs" id="sk" aria-label="Skills"></div>
+    <h3 class="lh">Languages</h3>
+    <div class="langs">
+      <div><b>Turkish</b><span>Native</span></div>
+      <div><b>English</b><span>Full professional proficiency</span><em>IELTS Academic 8.0 · Reading 9.0 · Listening 8.5 · Speaking 8.5</em></div>
+      <div><b>German</b><span>Beginner · A1</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ed{display:grid;gap:0}
+.ed>div{display:flex;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.ed>div:first-child{padding-top:0}
+.ed h3{font-size:16px;font-weight:600;margin:0}
+.ed p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.ed .when{font-size:13px;color:var(--dim)}
+</style>
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="ed" id="ed"></div>
+  </div>
+</section>
+
+<style>
+#contact h2{font-size:clamp(30px,5vw,40px);letter-spacing:-.03em;margin-bottom:12px}
+#contact p{color:var(--soft);margin:0 0 26px;max-width:34em}
+.mailbox{display:flex;flex-wrap:wrap;align-items:center;gap:10px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 14px 14px 20px;margin-bottom:16px}
+.mailbox a{flex:1;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
+.mailbox button{min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:#181818;color:var(--ink);font:500 14px Geist,sans-serif;cursor:pointer}
+.mailbox button:hover{border-color:#3a3a3a}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>I'm looking for working student positions and internships in product management and marketing. The quickest way to reach me is by email.</p>
+    <div class="mailbox"><a href="mailto:damlabaklaciii@gmail.com">damlabaklaciii@gmail.com</a><button id="copy" type="button">Copy</button></div>
+    <div class="cta" style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="btn" href="https://www.linkedin.com/in/damlabaklaci" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="Damla_Baklaci_CV.pdf" download>Download resume</a>
+    </div>
+  </div>
+</section>
+<style>
+.mband{border-top:1px solid var(--line);padding:44px 0}
+.mband .wrap{display:flex;align-items:center;gap:14px}
+.np{display:flex;align-items:flex-end;gap:3px;height:16px;flex:none}
+.np i{width:3px;height:100%;border-radius:2px;background:var(--acc);transform-origin:bottom;transform:scaleY(.3)}
+.mband.in .np i{animation:np 1s ease-in-out infinite alternate}
+.np i:nth-child(2){animation-delay:-.4s!important;animation-duration:.8s!important}
+.np i:nth-child(3){animation-delay:-.7s!important;animation-duration:1.2s!important}
+@keyframes np{to{transform:scaleY(1)}}
+.mband p{margin:0;color:var(--soft);font-size:16px}
+@media (prefers-reduced-motion:reduce){.np i{transform:scaleY(.7)}}
+</style>
+<section class="mband" id="music" aria-label="Music">
+  <div class="wrap">
+    <span class="np" aria-hidden="true"><i></i><i></i><i></i></span>
+    <p>When I'm not working, I'm usually making music. I sing, play guitar, and have been playing drums for over ten years.</p>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Damla Baklacı</span><span><a href="#top">Back to top ↑</a></span></div></footer>
+
+<style>
+.prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#a78bfa,#f0abfc);z-index:20}
+header nav a.on{color:var(--ink)}
+.herobg{position:relative;overflow:hidden}
+.herobg .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.45;-webkit-mask:radial-gradient(ellipse 70% 70% at 50% 30%,#000,transparent 75%);mask:radial-gradient(ellipse 70% 70% at 50% 30%,#000,transparent 75%)}
+.herobg .glow{position:absolute;width:620px;height:620px;left:50%;top:-260px;margin-left:-310px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.28),rgba(240,171,252,.08) 45%,transparent 70%);filter:blur(10px);animation:float 14s ease-in-out infinite alternate}
+@keyframes float{0%{transform:translate(-140px,0)}50%{transform:translate(120px,60px)}100%{transform:translate(-40px,120px)}}
+.herobg .hero{position:relative}
+.hero h1 .ch{display:inline-block;opacity:0;transform:translateY(.4em);animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.rot{display:inline-block;position:relative;color:var(--ink);font-weight:500}
+.rot span{display:inline-block;background:linear-gradient(90deg,#c4b5fd,#f0abfc);-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity .35s,transform .35s}
+.rot span.out{opacity:0;transform:translateY(-8px)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.spot{position:relative;isolation:isolate}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),rgba(167,139,250,.12),transparent 60%);z-index:-1}
+.spot:hover::before{opacity:1}
+.spot:hover{border-color:#34304a!important}
+.xp article,.langs div,.nums div{transition:transform .25s,border-color .25s}
+.xp article:hover{transform:translateY(-2px)}
+.pj .shots img{transition:transform .35s}
+.pj .shots img:hover{transform:translateY(-6px) scale(1.02)}
+.btn.w{position:relative;overflow:hidden}
+.btn.w::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);animation:shine 5s ease-in-out 2s infinite}
+@keyframes shine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero h1 .ch{opacity:1;transform:none}}
+</style>
+<script>
+{
+const xp=[
+ ["Product Management & Sales Planning Intern","Mercedes-Benz · Istanbul","Jul 2025 – Jun 2026",[
+  "Supported monthly sales and production forecasts for 20+ passenger car models by analyzing market volume projections and sales performance.",
+  "Tracked competitor pricing, campaigns and market activities for both ICE and BEV models to support product management decisions.",
+  "Prepared monthly dashboards and executive summaries on sales performance, pricing trends and stock availability for management reporting.",
+  "Updated CEO-level presentation materials by consolidating sales, product, pricing and stock-related inputs into clear executive slides.",
+  "Provided coordination support to the department head, including meeting planning, travel arrangements, internal communication and team organization."],["Sales forecasting","Competitor analysis","Dashboards","Executive reporting"]],
+ ["Product Marketing Working Student","Siemens · Istanbul","Aug 2024 – Jun 2025",[
+  "Prepared and analyzed Excel reports to monitor competitor activities and market trends in the Electrical Products division.",
+  "Supported the management of marketing tools and contributed to the creation and localization of product materials to improve customer communication.",
+  "Coordinated cross-functional projects, prepared meeting notes and ensured the smooth execution of marketing activities.",
+  "Planned, organized and executed training programs for authorized Siemens distributors and managed all related operational processes."],["Product marketing","Market analysis","Localization","Training programs"]],
+ ["Marketing Intern","Tan-eks · Istanbul","Jul 2023 – Aug 2023",[
+  "Conducted market research and competitor analysis to identify automotive industry trends.",
+  "Supported social media campaign development and content planning.",
+  "Assisted in customer communication and maintained relationships with international clients."],["Market research","Social media","Client communication"]]
+];
+document.getElementById('xp').innerHTML=xp.map(([r,c,w,b,t])=>`<article><div class="top"><h3>${r}</h3><span class="when mono">${w}</span></div><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${t.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+const sk=[
+ ["Business",["Product management","Product marketing","Marketing strategy","Market & competitive analysis","Sales planning & forecasting","Project management"]],
+ ["Analytical",["Data analysis","Statistics","Data visualization","Machine learning","NLP","Reporting"]],
+ ["Tools",["Excel (advanced)","PowerPoint (advanced)","Word","Power BI","Tableau","Microsoft Project","SharePoint","Miro"]],
+ ["Programming",["Python","R","SQL","Java","MATLAB","Git"]],
+ ["Languages",["Turkish · native","English · full professional proficiency","German · A1"]]
+];
+const rows=[sk[0][1],sk[1][1].concat(sk[3][1]),sk[2][1]];
+document.getElementById('sk').innerHTML=rows.map(r=>{const t=r.map(x=>`<span>${x}</span>`).join('');return `<div class="mq"><div class="tr">${t}${t.replace(/<span>/g,'<span class="dup" aria-hidden="true">')}</div></div>`}).join('');
+
+const ed=[
+ ["MSc Management and Technology","Technical University of Munich · Marketing & Computer Engineering","Oct 2026 – present"],
+ ["BSc Management Engineering","Istanbul Technical University · GPA 3.28 / 4.00","Sep 2021 – Jul 2026"],
+ ["Erasmus Exchange · Management of Technology","Delft University of Technology","Feb 2024 – Jul 2024"]
+];
+document.getElementById('ed').innerHTML=ed.map(([d,s,w])=>`<div><div><h3>${d}</h3><p>${s}</p></div><span class="when mono">${w}</span></div>`).join('');
+
+const cp=document.getElementById('copy');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('damlabaklaciii@gmail.com');cp.textContent='Copied'}catch(e){cp.textContent='Select the address to copy'}setTimeout(()=>cp.textContent='Copy',2000)});
+/* motion */
+
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const h1=document.querySelector('.hero h1');
+h1.innerHTML=[...h1.textContent].map((c,i)=>c===' '?' ':`<span class="ch" style="animation-delay:${i*35}ms">${c}</span>`).join('');
+const words=['product management','marketing strategy','data analysis','product design'];
+let wi=0;const rot=document.getElementById('rot');
+if(!RM)setInterval(()=>{rot.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;rot.textContent=words[wi];rot.classList.remove('out')},350)},2600);
+const targets=document.querySelectorAll('section h2,.about li,.about .music,.xp article,.pj,.lh,.langs div,.ed>div,.mailbox,#contact p,#contact .cta,.mqs,.mband');
+targets.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(el.matches('.about li,.langs div,.ed>div')?[...el.parentNode.children].indexOf(el)*90:0)+'ms'});
+const count=el=>{const raw=el.textContent;const m=raw.match(/^([\d,.]+)(.*)$/);if(!m)return;const end=parseFloat(m[1].replace(/,/g,''));const dec=(m[1].split('.')[1]||'').length;const t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-p,3),v=end*e;el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US'))+m[2];if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.matches('.pj')&&!RM)e.target.querySelectorAll('.nums b').forEach(count);io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+targets.forEach(el=>io.observe(el));
+document.querySelectorAll('.xp article,.pj,.langs div,.mailbox,.nums div').forEach(el=>{el.classList.add('spot');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--x',(e.clientX-r.left)+'px');el.style.setProperty('--y',(e.clientY-r.top)+'px')})});
+const prog=document.getElementById('prog');
+const links=[...document.querySelectorAll('#nav a[href^="#"]')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const onScroll=()=>{const h=document.documentElement;prog.style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight||1)})`;let cur=null;secs.forEach(sc=>{if(sc.getBoundingClientRect().top<120)cur=sc.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body>
+</html>
